@@ -7,3 +7,6 @@ Minimal reproductions for bugs reported to [e2e-inc/e2e](https://github.com/e2e-
 | [shared-params-cycle](shared-params-cycle) | The same object under two `params` keys fails as "params contains a cycle" |
 | [bedrock-429-overflow](bedrock-429-overflow) | A Bedrock 429 throttle is classified as `CONTEXT_OVERFLOW` |
 | [ai-trace-buffer](ai-trace-buffer) | `--ai-trace` writes a Node Buffer tool result as a byte array |
+| [json-fence-tag](json-fence-tag) | A JSON answer in a code fence tagged `JSON`, `Json` or `jsonc` is rejected as invalid |
+| [act-params-budget](act-params-budget) | `agent.act` params are not counted when the screen is cut to fit `maxInputTokens` |
+| [failure-streak-warning](failure-streak-warning) | A second run of failed tool calls after a success gets no warning |
